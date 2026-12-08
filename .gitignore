@@ -1,0 +1,24 @@
+# Editor
+.vscode/
+.vs/
+
+# Sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# .NET
+bin/
+obj/
+publish/
+TestResults/
+*.user
+*.suo
+
+# Registros
+*.log
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
